@@ -1,0 +1,1 @@
+/Users/nailsharipov/Library/Python/3.9/bin/manim -pql mapple_draw.py ShoelaceMaple
